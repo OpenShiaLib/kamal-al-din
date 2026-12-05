@@ -1,0 +1,20 @@
+slug: kamal-al-din
+source_id: 18567
+source_key: "18567-ar-kamalodin"
+title:
+  original: "كمال الدين و تمام النعمة"
+  en: "Kamal al-Din"
+author:
+  original: "محمد بن علی بن بابویه شیخ صدوق"
+language: "ar"
+volume_count: 2
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
