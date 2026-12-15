@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "محمد بن علی بن بابویه شیخ صدوق",
-  "volumes": 2
+  "volumes": 2,
+  "exports": "volumes"
 }
